@@ -49,7 +49,7 @@ Make sure you have Python 3.10+ installed and a working webcam.
 You'll need a Google Gemini API Key. Set it in your environment
 
 3. Installation
-git clone https://github.com/yourusername/ai-gym-trainer.git
+git clone https://github.com/Aman-5011/ai-gym-trainer.git
 cd ai-gym-trainer
 pip install -r requirements.txt
 
